@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science (AI & ML) undergraduate.
+- 🎓 Computer Science (AI & ML) undergraduate student.
 - 🤖 Passionate about building AI-powered products and intelligent machine learning systems.
 - 🧠 Interested in Generative AI, Large Language Models (LLMs), and real-world AI applications.
 - 🏆 Hackathon participant and AIML Club volunteer.
