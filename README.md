@@ -1,3 +1,6 @@
+
+
+```html
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080B18,50:312E81,100:2563EB&text=Rohith%20Kotte&fontColor=E0E7FF&fontSize=58&fontAlignY=42&desc=AI%2FML%20Engineer%20%C2%B7%20Software%20Engineer%20%C2%B7%20Data%20Scientist&descSize=14&descColor=A5B4FC&descAlignY=65&animation=fadeIn" />
@@ -5,18 +8,6 @@
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Turning+Ideas+into+AI-Powered+Products;Building+Smart+Systems+with+Machine+Learning;Always+Learning+New+Technologies" alt="Typing intro" />
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/rohith-kotte">
-  <img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-1E40AF?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-</a>
-
-&nbsp;
-
-<a href="mailto:kotterohith2006@gmail.com">
-  <img src="https://img.shields.io/badge/GET%20IN%20TOUCH-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch" />
-</a>
 
 </div>
 
@@ -116,13 +107,11 @@ An AI/ML-powered platform designed to help users understand ozone conditions and
 <div align="center">
 
 <a href="https://www.linkedin.com/in/rohith-kotte">
-  <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-1E40AF?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
 </a>
-
-&nbsp;
-
+&nbsp;&nbsp;
 <a href="mailto:kotterohith2006@gmail.com">
-  <img src="https://img.shields.io/badge/Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/GET%20IN%20TOUCH-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch" />
 </a>
 
 </div>
@@ -136,3 +125,5 @@ An AI/ML-powered platform designed to help users understand ozone conditions and
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,100:312E81&height=100&section=footer" alt="Footer banner" />
 
 </div>
+```
+
