@@ -1,11 +1,11 @@
 
-
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080B18,50:312E81,100:2563EB&text=Rohith%20Kotte&fontColor=E0E7FF&fontSize=58&fontAlignY=42&desc=AI%2FML%20Engineer%20%C2%B7%20Software%20Engineer%20%C2%B7%20Data%20Scientist&descSize=14&descColor=A5B4FC&descAlignY=65&animation=fadeIn" />
+<a href="https://rohithk2626.github.io/name-animation/">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080B18,50:312E81,100:2563EB&text=Rohith%20Kotte&fontColor=E0E7FF&fontSize=58&fontAlignY=42&desc=AI%2FML%20Engineer%20%C2%B7%20Software%20Engineer%20%C2%B7%20Data%20Scientist&descSize=14&descColor=A5B4FC&descAlignY=65&animation=fadeIn" alt="Rohith Kotte - Interactive name" />
+</a>
 
-<br />
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Turning+Ideas+into+AI-Powered+Products;Building+Smart+Systems+with+Machine+Learning;Always+Learning+New+Technologies" alt="Typing intro" />
 
@@ -89,7 +89,15 @@ An AI/ML-powered platform designed to help users understand ozone conditions and
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="./assets/github-stats.gif" width="100%" alt="Rohith's animated GitHub statistics" />
+
+<img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="GitHub statistics" />
+
+<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Most used programming languages" />
+
+<br/><br/>
+
+<img src="./profile/streak.svg" width="70%" alt="GitHub contribution streak" />
+
 </div>
 
 ---
@@ -117,5 +125,5 @@ An AI/ML-powered platform designed to help users understand ozone conditions and
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,100:312E81&height=100&section=footer" alt="Footer banner" />
 
 </div>
-
+```
 
