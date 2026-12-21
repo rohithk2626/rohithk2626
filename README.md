@@ -1,298 +1,131 @@
 
-<!-- =========================================================
-     ROHITH KOTTE | GITHUB PROFILE README
-     Design: NEURAL / Midnight Intelligence
-     ========================================================= -->
 
-<div align="center">
+\<div align="center">
 
-<!-- HERO BANNER -->
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080B18,50:312E81,100:2563EB&text=Rohith%20Kotte&fontColor=E0E7FF&fontSize=58&fontAlignY=42&desc=AI%2FML%20Engineer%20%C2%B7%20Software%20Engineer%20%C2%B7%20Data%20Scientist&descSize=14&descColor=A5B4FC&descAlignY=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=230\&color=0:080B18,50:312E81,100:2563EB\&text=Rohith%20Kotte\&fontColor=E0E7FF\&fontSize=58\&fontAlignY=42\&desc=AI%2FML%20Engineer%20%C2%B7%20Software%20Engineer%20%C2%B7%20Data%20Scientist\&descSize=14\&descColor=A5B4FC\&descAlignY=65\&animation=fadeIn)" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:080B18,45:1E1B4B,100:312E81&text=ROHITH%20KOTTE&fontColor=E0E7FF&fontSize=58&fontAlignY=42&desc=ENGINEERING%20INTELLIGENCE&descSize=16&descColor=A5B4FC&descAlignY=63&animation=fadeIn" />
+\<br/>
 
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Turning+Ideas+into+AI-Powered+Products;Building+Smart+Systems+with+Machine+Learning;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1200\&color=2F81F7\&center=true\&vCenter=true\&width=620\&lines=Turning+Ideas+into+AI-Powered+Products;Building+Smart+Systems+with+Machine+Learning;Always+Learning+New+Technologies)" alt="Typing intro">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=A5B4FC&center=true&vCenter=true&width=700&lines=AI%2FML+Engineer+%7C+Software+Developer;Turning+complex+ideas+into+intelligent+systems;Exploring+the+future+of+Artificial+Intelligence;Learn.+Build.+Experiment.+Repeat." alt="Animated introduction"/>
+\<br/>\<br/>
 
-<br/><br/>
+\<a href="[https://www.linkedin.com/in/rohith-kotte](https://www.linkedin.com/in/rohith-kotte)">
+\<img src="[https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-1E40AF?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-1E40AF?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+\&nbsp;
+\<a href="mailto\:kotterohith2006\@gmail.com">
+\<img src="[https://img.shields.io/badge/GET%20IN%20TOUCH-B91C1C?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/GET%20IN%20TOUCH-B91C1C?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
 
-<a href="https://www.linkedin.com/in/rohith-kotte">
-<img src="https://img.shields.io/badge/LINKEDIN-111827?style=for-the-badge&logo=linkedin&logoColor=60A5FA" />
-</a>
-&nbsp;
-<a href="mailto:kotterohith2006@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=FCA5A5" />
-</a>
-&nbsp;
-<a href="https://github.com/rohithk2626">
-<img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=E2E8F0" />
-</a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/FOCUS-Artificial%20Intelligence-312E81?style=flat-square" />
-<img src="https://img.shields.io/badge/INTEREST-Machine%20Learning-1E3A8A?style=flat-square" />
-<img src="https://img.shields.io/badge/MINDSET-Always%20Building-164E63?style=flat-square" />
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+## 👨‍💻 About Me
 
-# 01 — THE MIND BEHIND THE CODE
-
-*Building technology that transforms ideas into intelligent solutions.*
-
-</div>
-
-<table>
-<tr>
-<td width="58%" valign="top">
-
-### Hello, I'm Rohith! 👋
-
-I'm a Computer Science undergraduate specialising in **Artificial Intelligence and Machine Learning**.
-
-I enjoy exploring how technology can solve real-world problems, particularly through intelligent applications, machine learning and software engineering.
-
-My approach is simple: understand the problem, experiment with solutions, and build something useful.
-
-**What interests me:**
-
-- Artificial Intelligence & Machine Learning
-- Generative AI, LLMs and RAG
-- Full-stack application development
-- Data Science and intelligent analytics
-- Cloud technologies and MLOps
-- Software engineering and problem solving
-
-</td>
-<td width="42%" valign="top">
-
-### CURRENT PROFILE
-
-```yaml
-name: Rohith Kotte
-
-specialization:
-  - AI / ML
-  - Computer Science
-
-career_interests:
+- 🎓 Computer Science (AI & ML) undergraduate.
+- 🤖 Passionate about building AI-powered products and intelligent machine learning systems.
+- 🧠 Interested in Generative AI, Large Language Models (LLMs), and real-world AI applications.
+- 🏆 Hackathon participant and AIML Club volunteer.
+- 🚀 Exploring opportunities in:
   - AI/ML Engineering
   - Software Engineering
-  - Data Science
+  - Data Analytics & Data Science
 
-currently_learning:
-  - Deep Learning
-  - LLMs & RAG
-  - DSA
-  - Cloud & MLOps
+### 🌱 Currently Learning
 
-community:
-  - AIML Club
-  - Hackathons
-
-philosophy: Build with purpose.
-```
-
-</td>
-</tr>
-</table>
+- Deep Learning
+- Large Language Models (LLMs) & RAG
+- Data Structures and Algorithms
+- Cloud Computing & MLOps
 
 ---
 
-<div align="center">
+## 🚀 Featured Project
 
-# 02 — FEATURED ENGINEERING
+### 🌍 OzoneGuard AI – Local Ozone & UV Risk Prediction System
 
-*Ideas become interesting when they become real.*
+An AI/ML-powered platform designed to help users understand ozone conditions and UV radiation risks across India.
 
-</div>
+**Key Features:**
 
-<br/>
+- Location-based ozone and UV risk predictions.
+- Environmental data analysis and forecasting.
+- Interactive dashboards and historical trends.
+- Weather-based UV exposure insights.
 
-<h3 align="center">🌍 OzoneGuard AI</h3>
+**Tech Stack:** Python, Machine Learning, XGBoost, LSTM, FastAPI, Firebase, NASA OMI, CAMS, Open-Meteo.
 
-<p align="center">
-  <b>Local Ozone & UV Risk Prediction System</b>
-</p>
-
-<p align="center">
-  <img width="95%" src="https://raw.githubusercontent.com/rohithk2626/OzoneGuard-AI/main/docs/assets/screenshot-home.png" alt="OzoneGuard AI application preview"/>
-</p>
-
-**The problem**
-
-Environmental information is spread across satellite datasets, atmospheric models and weather services. Understanding local ozone conditions and UV exposure requires bringing these sources together.
-
-**The solution**
-
-OzoneGuard AI is a full-stack machine learning application that combines satellite, atmospheric and weather information to provide location-specific ozone and UV insights across India.
-
-**ENGINEERING HIGHLIGHTS**
-
-| Capability | Implementation |
-|:---|:---|
-| Forecasting | XGBoost and LSTM |
-| Backend | FastAPI |
-| Machine Learning | PyTorch, Scikit-learn |
-| Data Processing | Pandas, NumPy |
-| Environmental Data | NASA OMI, CAMS, Open-Meteo |
-| Authentication | Firebase |
-| Testing | Pytest |
-| Automation | GitHub Actions |
-
-**Key features**
-
-- Location-based environmental information across India.
-- Hourly ozone and UV predictions for the next 24 hours.
-- Calibrated 90% prediction intervals.
-- Interactive map and location search.
-- Historical environmental analytics.
-- Saved locations and user authentication.
-
-<div align="center">
-
-<a href="https://github.com/rohithk2626/OzoneGuard-AI">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-4F46E5?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+🔗 [View OzoneGuard AI Repository](https://github.com/rohithk2626/OzoneGuard-AI)
 
 ---
 
-<div align="center">
+## 🛠️ Tech Stack
 
-# 03 — TECHNOLOGY ECOSYSTEM
+### 💻 Languages
 
-*Tools I use to turn concepts into working systems.*
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,java,c,js](https://skillicons.dev/icons?i=python,java,c,js)"/>
+\</p>
 
-</div>
+### 🤖 AI / ML & Data Science
 
-### 01. Programming Languages
+\<p>
+\<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn](https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn)"/>
+\</p>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css&theme=dark" />
-</p>
+### 🌐 Backend & Frontend
 
-### 02. Artificial Intelligence & Data Science
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,react,fastapi](https://skillicons.dev/icons?i=html,css,react,fastapi)"/>
+\</p>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" />
-</p>
+### 🗄️ Databases
 
-<p>
-<img src="https://img.shields.io/badge/Scikit--Learn-172554?style=flat-square&logo=scikitlearn&logoColor=FACC15"/>
-<img src="https://img.shields.io/badge/NumPy-172554?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-172554?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/XGBoost-172554?style=flat-square"/>
-<img src="https://img.shields.io/badge/Matplotlib-172554?style=flat-square"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-172554?style=flat-square&logo=huggingface&logoColor=yellow"/>
-<img src="https://img.shields.io/badge/LangChain-172554?style=flat-square&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-172554?style=flat-square&logo=jupyter&logoColor=orange"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql,firebase](https://skillicons.dev/icons?i=mysql,firebase)"/>
+\</p>
 
-### 03. Web Development
+### ⚙️ Tools & Cloud
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,react,tailwind&theme=dark"/>
-</p>
-
-### 04. Databases & Cloud
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,aws,gcp&theme=dark"/>
-</p>
-
-### 05. Developer Tools
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,vscode&theme=dark"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,aws](https://skillicons.dev/icons?i=git,github,vscode,linux,aws)"/>
+\</p>
 
 ---
 
-<div align="center">
+## 📊 GitHub Statistics
 
-# 04 — GITHUB ACTIVITY
+\<div align="center">
 
-*Consistency is part of the engineering process.*
+\<img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" /> \<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" />
 
-<br/>
+\<br/>
 
-<img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub statistics"/>
-<img width="49%" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most committed languages"/>
+\<img src="./profile/streak.svg" width="70%" />
 
-<br/><br/>
-
-<img width="80%" src="./profile/streak.svg" alt="GitHub contribution streak"/>
-
-<br/><br/>
-
-<a href="https://github.com/rohithk2626?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-312E81?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+## 🤝 Connect With Me
 
-# 05 — BEYOND THE TERMINAL
+\<div align="center">
 
-</div>
+\<a href="[https://www.linkedin.com/in/rohith-kotte](https://www.linkedin.com/in/rohith-kotte)"> \<img src="[https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<a href="mailto\:kotterohith2006\@gmail.com"> \<img src="[https://img.shields.io/badge/Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Get%20in%20touch-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
 
-### 🏆 Community & Collaboration
-
-- Hackathon participant.
-- Volunteer in organising college hackathons.
-- Active involvement with the AIML Club.
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 Continuous Growth
-
-- Exploring emerging AI technologies.
-- Learning through hands-on projects.
-- Experimenting with intelligent applications.
-- Improving software engineering skills.
-
-</td>
-</tr>
-</table>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-# 06 — LET'S CONNECT
+### ✨ Turning Ideas into Intelligent Solutions
 
-*Good ideas become better when people build together.*
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080B18,100:312E81&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:080B18,100:312E81\&height=100\&section=footer)"/>
 
-<br/>
+\</div>
 
-<a href="https://www.linkedin.com/in/rohith-kotte">
-<img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-1E40AF?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:kotterohith2006@gmail.com">
-<img src="https://img.shields.io/badge/GET%20IN%20TOUCH-B91C1C?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:1E1B4B,100:080B18&height=130&section=footer"/>
-
-### THINK DEEPLY. BUILD FEARLESSLY. KEEP EVOLVING.
-
-<sub>Thanks for visiting my corner of GitHub. 🚀</sub>
-
-</div>
