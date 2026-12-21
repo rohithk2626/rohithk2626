@@ -1,6 +1,6 @@
 
 
-```html
+
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080B18,50:312E81,100:2563EB&text=Rohith%20Kotte&fontColor=E0E7FF&fontSize=58&fontAlignY=42&desc=AI%2FML%20Engineer%20%C2%B7%20Software%20Engineer%20%C2%B7%20Data%20Scientist&descSize=14&descColor=A5B4FC&descAlignY=65&animation=fadeIn" />
