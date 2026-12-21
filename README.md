@@ -89,15 +89,7 @@ An AI/ML-powered platform designed to help users understand ozone conditions and
 ## 📊 GitHub Statistics
 
 <div align="center">
-
-<img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="GitHub statistics" />
-
-<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Most used programming languages" />
-
-<br /><br />
-
-<img src="./profile/streak.svg" width="70%" alt="GitHub contribution streak" />
-
+  <img src="./assets/github-stats.gif" width="100%" alt="Rohith's animated GitHub statistics" />
 </div>
 
 ---
