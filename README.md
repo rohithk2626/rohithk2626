@@ -125,5 +125,5 @@ An AI/ML-powered platform designed to help users understand ozone conditions and
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,100:312E81&height=100&section=footer" alt="Footer banner" />
 
 </div>
-```
+
 
