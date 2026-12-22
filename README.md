@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="https://rohithk2626.github.io/name-animation/">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080B18,50:312E81,100:2563EB&text=Rohith%20Kotte&fontColor=E0E7FF&fontSize=58&fontAlignY=42&desc=AI%2FML%20Engineer%20%C2%B7%20Software%20Engineer%20%C2%B7%20Data%20Scientist&descSize=14&descColor=A5B4FC&descAlignY=65&animation=fadeIn" alt="Rohith Kotte - Interactive name" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080B18,50:312E81,100:2563EB&text=Rohith%20Kotte&fontColor=E0E7FF&fontSize=58&fontAlignY=42&desc=AI%2FML%20Engineering%20%C2%B7%20Software%20Engineering%20%C2%B7%20Data%20Analytics&descSize=20&descColor=A5B4FC&descAlignY=65&animation=fadeIn" alt="Rohith Kotte - Interactive name" />
 </a>
 
 <br/>
@@ -126,4 +126,3 @@ An AI/ML-powered platform designed to help users understand ozone conditions and
 
 </div>
 ```
-
