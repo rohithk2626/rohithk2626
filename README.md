@@ -48,6 +48,8 @@ An AI/ML-powered platform designed to help users understand ozone conditions and
 
 **Tech Stack:** Python, Machine Learning, XGBoost, LSTM, FastAPI, Firebase, NASA OMI, CAMS, Open-Meteo.
 
+**Results:** trained on 4.3M+ rows from 38 Indian cities. Test R² of **0.90 for ozone** and **0.96 for UV** against CAMS data, with about **20% lower ozone error** (MAE) than the best baseline.
+
 🔗 [View OzoneGuard AI Repository](https://github.com/rohithk2626/OzoneGuard-AI)
 
 ---
